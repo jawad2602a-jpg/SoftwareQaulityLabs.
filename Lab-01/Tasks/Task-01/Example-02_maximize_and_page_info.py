@@ -1,0 +1,16 @@
+"""Example 2 — Maximize Window & Read Page Info (Lab 01).
+
+Opens Chrome maximized, loads python.org, and prints the
+current URL and page title.
+"""
+from selenium import webdriver
+
+driver = webdriver.Chrome()
+driver.maximize_window()
+
+driver.get("https://www.python.org")
+
+print("Current URL:", driver.current_url)
+print("Page Title:", driver.title)
+
+driver.quit()
